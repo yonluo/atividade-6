@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Verificação de Aprovação de Aluno</title>
+</head>
+<body>
+    <h1>Sistema de Verificação de Aprovação</h1>
+
+    <script type="text/javascript">
+    	var nomeAluno = "Mariana";
+    	var nota = 8.5;
+    	var faltas = 5;
+     
+    	if (nota >= 7 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: APROVADO<br>");
+    	} else if (nota >= 5 && nota <= 6.9 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: RECUPERAÇÃO<br>");
+    	} else {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: REPROVADO<br>");
+    	}
+    </script>
+
+    <script type="text/javascript">
+    	var nomeAluno = "João";
+    	var nota = 6.0;
+    	var faltas = 8;
+     
+    	if (nota >= 7 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: APROVADO<br>");
+    	} else if (nota >= 5 && nota <= 6.9 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: RECUPERAÇÃO<br>");
+    	} else {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: REPROVADO<br>");
+    	}
+    </script>
+
+    <script type="text/javascript">
+    	var nomeAluno = "Ana";
+    	var nota = 9.0;
+    	var faltas = 15;
+     
+    	if (nota >= 7 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: APROVADO<br>");
+    	} else if (nota >= 5 && nota <= 6.9 && faltas <= 10) {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: RECUPERAÇÃO<br>");
+    	} else {
+        	document.write("Nome: " + nomeAluno + ", Nota: " + nota + ", Faltas: " + faltas + ", Resultado: REPROVADO<br>");
+    	}
+    </script>
+</body>
+</html>
